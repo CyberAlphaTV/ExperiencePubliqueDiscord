@@ -1,0 +1,12 @@
+{
+  "name": "experience-publique-discord",
+  "version": "1.0.0",
+  "description": "Bot Discord collaboratif",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  }
+}
